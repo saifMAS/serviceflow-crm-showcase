@@ -6,11 +6,11 @@ A customer calls about three air conditioners at one branch. The dispatcher need
 
 **[Discuss a pilot with Saif](https://www.linkedin.com/in/saif-ratib5/)** · [See the workflow](#a-maintenance-call-from-start-to-finish) · [العرض بالعربية](README.ar.md)
 
-![Dashboard with upcoming visits, follow-ups and job values from fictional records](screens/overview-1280.png)
+![Dashboard with upcoming visits, follow-ups and job values from fictional records](screens/demo-en0.png)
 
 [Engineering case study](ENGINEERING.md) · [All screenshots](screens/) · [Offline product tour](index.html)
 
-Download the raw `index.html` file and open it in a browser for a guided tour in English or Arabic. The tour uses eight screenshots with fictional data. The application interface is in English.
+Download the raw `index.html` file and open it in a browser for a guided tour in English or Arabic. Switch languages to see each of the seven screens in English or right-to-left Arabic. All records in the tour are fictional. The controls navigate screenshots, so no account or server is required.
 
 ## A maintenance call from start to finish
 
@@ -22,11 +22,11 @@ I tested the full workflow locally with a fictional air-conditioning company in 
 4. Close the appointment separately, then schedule a customer follow-up.
 5. Confirm that open estimates fall to zero, completed work totals JOD 140 and the record survives an application restart.
 
-| Customer history | Work order |
+| Arabic job record | English job record |
 | --- | --- |
-| ![Customer and locations](screens/customer-1280.png) | ![Job detail](screens/job-detail-1280.png) |
+| ![Arabic job timeline and estimate](screens/demo-ar5.png) | ![Job detail](screens/demo-en5.png) |
 | **Weekly dispatch** | **Follow-up tasks** |
-| ![Calendar](screens/calendar-1280.png) | ![Tasks](screens/tasks-1280.png) |
+| ![Calendar](screens/demo-ar4.png) | ![Tasks](screens/demo-en6.png) |
 
 ## What changed when I closed the job?
 
