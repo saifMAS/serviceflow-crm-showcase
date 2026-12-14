@@ -32,6 +32,10 @@ I tested the full workflow locally with a fictional air-conditioning company in 
 
 The open estimate fell from JOD 150 to zero and completed work rose to JOD 140. The scheduled visit count stayed at one until I closed the appointment. That distinction matters when a technician needs to come back for a second visit. A dispatcher should also see a reminder about outstanding visits before closing a job. That’s the next improvement I’d test.
 
+## Verify the sample export
+
+Run `python3 checks/test_export.py` from the repository root. Three tests read the [sample CSV](checks/job.csv) and check the job number, Arabic text, completion status and amounts. The export stores 140,000 fils for the final price of JOD 140.000. These checks run offline and cover only this example.
+
 ## Engineering
 
 React, Vite and TypeScript on the frontend. Express on Node.js with PostgreSQL, Drizzle and Clerk. Each company runs a separate installation and database. Technicians are scheduling records. Staff access requires a verified identity and an active local account.
