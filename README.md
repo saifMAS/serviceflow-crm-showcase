@@ -2,7 +2,9 @@
 
 **Field service management for small maintenance teams** · [Saif](https://github.com/saifMAS) · [العربية](README.ar.md)
 
-ServiceFlow helps a dispatcher answer three questions. Who needs a visit? Which technician is going? What was the job worth when it closed?
+A customer calls about three air conditioners at one branch. The dispatcher needs the right address, an available technician and a way to track the final price against the estimate. ServiceFlow keeps the service history on the customer record.
+
+**[Discuss a pilot with Saif](https://www.linkedin.com/in/saif-ratib5/)** · [See the workflow](#a-maintenance-call-from-start-to-finish) · [العرض بالعربية](README.ar.md)
 
 ![Dashboard with upcoming visits, follow-ups and job values from fictional records](screens/overview-1280.png)
 
@@ -26,6 +28,10 @@ I tested the full workflow locally with a fictional air-conditioning company in 
 | **Weekly dispatch** | **Follow-up tasks** |
 | ![Calendar](screens/calendar-1280.png) | ![Tasks](screens/tasks-1280.png) |
 
+## What changed when I closed the job?
+
+The open estimate fell from JOD 150 to zero and completed work rose to JOD 140. The scheduled visit count stayed at one until I closed the appointment. That distinction matters when a technician needs to come back for a second visit. A dispatcher should also see a reminder about outstanding visits before closing a job. That’s the next improvement I’d test.
+
 ## Engineering
 
 React, Vite and TypeScript on the frontend. Express on Node.js with PostgreSQL, Drizzle and Clerk. Each company runs a separate installation and database. Technicians are scheduling records. Staff access requires a verified identity and an active local account.
@@ -36,4 +42,6 @@ I defined the commercial use case, directed AI-assisted implementation with Repl
 
 This repository contains a portfolio case study. Application source is private. The local pilot uses test data. A customer rollout still needs deployment checks, independent security review and a verified off-host recovery path.
 
-[Professional contact](https://www.linkedin.com/in/saif-ratib5/)
+## Planning a pilot
+
+I work with small maintenance teams on dispatch workflows. For a walkthrough, [message me on LinkedIn](https://www.linkedin.com/in/saif-ratib5/) with your team size, how you book visits today and one step that takes too long. A fictional example is enough. I’ll use it to show which steps fit the current pilot and which would need custom work.
